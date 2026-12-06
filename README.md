@@ -1,49 +1,70 @@
-Hi there! 👋 I'm Samiksha Panghate
-💻 Salesforce Developer | ☁️ CRM Enthusiast | 🚀 Tech Explorer
-✨ Passionate about building scalable Salesforce solutions and continuously learning new technologies.
 
-👩‍💻 About Me
-💼 Salesforce Developer with 4+ years of experience
-🌱 Currently exploring Salesforce Architecture
-⚡ Skilled in Apex, LWC, SOQL, and Integrations
-🎯 Passionate about clean code and automation
-📚 Learning advanced Salesforce development
-💡 Love solving real-world technical challenges
+<h1 align="center">Hi 👋, I'm Samiksha Panghate</h1>
 
-🛠️ Technical Skills
-☁️ Salesforce
-Apex Programming
-Lightning Web Components (LWC)
-SOQL & SOSL
-Salesforce Flows
-REST API Integration
-Salesforce Security
-Salesforce Deployment
-💻 Development Tools
-Visual Studio Code
-Git & GitHub
-Salesforce CLI
-Postman
-🚀 Featured Projects
-🔹 Salesforce Apex Practice
-A collection of Apex classes, triggers, and best practices.
+<h3 align="center">
+  Salesforce Developer | Apex | LWC | API Integration
+</h3>
 
-🔹 Lightning Web Components
-Reusable and interactive Salesforce Lightning Web Components.
+<p align="center">
+  Passionate about building scalable Salesforce solutions
+  and delivering business-focused applications.
+</p>
 
-🔹 Salesforce Integration
-REST API integration examples and projects.
+---
 
-📈 My GitHub Journey
-🌟 Building projects
+## 👩‍💻 About Me
 
-📚 Learning new technologies
+- 💼 Salesforce Developer with 4 years of experience.
+- 🚀 Currently working at LTIMindtree.
+- ⚡ Experienced in Salesforce Development and Customization.
+- 🔗 Working with REST API Integrations.
+- 💻 Skilled in Apex, Triggers, LWC and Salesforce Flows.
+- ☁️ Interested in Agentforce, Data Cloud and Salesforce AI.
+- 🌱 Always learning and exploring new Salesforce technologies.
 
-🚀 Improving development skills
+## 🛠️ Technical Skills
 
-🤝 Let's Connect!
-💼 LinkedIn: 
+| Category | Technologies |
+|---|---|
+| Salesforce | Sales Cloud, Service Cloud, Experience Cloud |
+| Development | Apex, Triggers, Batch Apex |
+| Frontend | Lightning Web Components, JavaScript |
+| Database | SOQL, SOSL |
+| Integration | REST API, SOAP API |
+| Automation | Salesforce Flows |
+| AI | Agentforce, Data Cloud |
+| Tools | VS Code, Git, Copado |
 
-📧 Email: 
+## 🏆 Salesforce Certifications
 
-⭐ Thanks for visiting my GitHub profile!
+- Salesforce Platform Developer I
+- Salesforce Platform App Builder
+- Salesforce Data Cloud Consultant
+- Salesforce Agentforce Specialist
+- Copado Certification
+
+## 🚀 Featured Projects
+
+### Salesforce Development
+- Apex Classes and Triggers
+- Lightning Web Components
+- Salesforce Automation using Flows
+- REST API Integration
+- Contact Management Solutions
+
+## 📌 Current Focus
+
+- Salesforce API Integrations
+- Advanced Apex Development
+- Lightning Web Components
+- Agentforce and AI-powered applications
+
+## 🤝 Connect With Me
+
+- 💻 GitHub: https://github.com/samiksha1106
+
+---
+
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile!
+</p>
